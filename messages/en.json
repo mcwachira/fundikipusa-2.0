@@ -1,0 +1,823 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "shop": "Shop",
+    "healthServices": "Health Services",
+    "portal": "Portal",
+    "gallery": "Gallery",
+    "donate": "Donate",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "language": "Language",
+    "switchLanguage": "Switch language",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openNavigation": "Open navigation",
+    "closeNavigation": "Close navigation",
+    "cart": "Shopping cart",
+    "cartWithCount": "Shopping cart, {count} {itemLabel}",
+    "item": "item",
+    "items": "items"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "shop": "Shop",
+    "healthServices": "Health Services",
+    "portal": "Portal",
+    "gallery": "Gallery",
+    "defaToken": "DeFa-Token",
+    "contact": "Contact"
+  },
+  "footer": {
+    "description": "A better future for the youth. Equipping young Kenyans with practical skills, knowledge and opportunities for self-sufficiency since 2010.",
+    "discoverMission": "Discover our mission",
+    "explore": "Explore",
+    "about": "About Us",
+    "projects": "Our Projects",
+    "shop": "Shop",
+    "healthServices": "Health Services",
+    "defaToken": "DeFa-Token",
+    "contact": "Contact",
+    "resources": "Resources",
+    "donate": "Donate",
+    "myOrders": "My Orders",
+    "portal": "Portal",
+    "gallery": "Gallery",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "getInTouch": "Get in touch",
+    "copyright": "All rights reserved."
+  },
+  "home": {
+    "metadata": {
+      "title": "Fundi Kipusa | A Better Future for the Youth in Kenya",
+      "description": "Fundi Kipusa equips young Kenyans with practical skills in agriculture, engineering, construction, blockchain and healthcare.",
+      "ogTitle": "Fundi Kipusa | A Better Future for the Youth",
+      "ogDescription": "Skills for self-sufficiency in Mtwapa, Kilifi since 2010."
+    },
+    "hero": {
+      "imageAlt": "Kenyan youth working on an organic farm",
+      "titlePrefix": "A better future",
+      "titleHighlight": "for the youth",
+      "description": "Since 2010 we have equipped young Kenyans with real skills in farming, engineering, construction and technology.",
+      "projectsCta": "Explore our projects",
+      "donateCta": "Support us"
+    },
+    "quickLinks": {
+      "missionTitle": "Our Mission",
+      "missionDescription": "Goals and vision",
+      "projectsTitle": "Our Projects",
+      "projectsDescription": "Farming, construction, engineering and blockchain",
+      "contactTitle": "Contact Us",
+      "contactDescription": "Be part of the community"
+    },
+    "work": {
+      "eyebrow": "What we do",
+      "title": "Skills that create opportunities",
+      "description": "We combine practical training, research and innovation to empower communities and create sustainable opportunities."
+    },
+    "areas": {
+      "agriculture": "Agriculture",
+      "engineering": "Engineering",
+      "construction": "Construction",
+      "blockchain": "Blockchain",
+      "explore": "Explore",
+      "fitness": "Fitness"
+    },
+    "about": {
+      "eyebrow": "Who we are",
+      "title": "About Fundi Kipusa",
+      "paragraphOne": "Fundi Kipusa is a volunteer-based local research, development and training organisation founded by Heino Dahmen in 2010.",
+      "paragraphTwo": "We bring young people into practical learning across agriculture, engineering, construction, outdoor fitness and digital technologies, including blockchain.",
+      "cta": "Discover our story",
+      "imageAlt": "Women taking part in a Fundi Kipusa community activity"
+    },
+    "quote": {
+      "text": "More than anything, we want people to succeed, professionally and personally.",
+      "attribution": "Founder and Mentor"
+    },
+    "health": {
+      "imageAlt": "Healthcare professional in nursing",
+      "eyebrow": "Healthcare opportunities",
+      "title": "Kenya ↔ Germany Healthcare Exchange",
+      "description": "A fair, time-limited exchange of nursing professionals, helping Germany's care sector while bringing skills and income back home to Kenya.",
+      "cta": "Learn about the programme"
+    },
+    "contact": {
+      "eyebrow": "Get involved",
+      "title": "Get in touch",
+      "description": "Have a question, want to collaborate, or support our work? We would love to hear from you."
+    },
+    "contactForm": {
+      "name": "Your name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email address",
+      "emailPlaceholder": "Enter your email",
+      "subject": "Subject",
+      "subjectPlaceholder": "How can we help?",
+      "message": "Your message",
+      "messagePlaceholder": "Tell us how we can help...",
+      "pending": "Please wait...",
+      "submit": "Send message",
+      "notConnected": "The contact form is not connected yet. Please contact us using the details in the footer."
+    }
+  },
+  "about": {
+    "metadata": {
+      "title": "About Fundi Kipusa",
+      "description": "Learn about Fundi Kipusa, our mission, our team and our work empowering young Kenyans with practical skills for self-sufficiency.",
+      "ogTitle": "About Fundi Kipusa",
+      "ogDescription": "Our mission is to empower young people with knowledge and skills for self-sufficiency."
+    },
+    "hero": {
+      "title": "About us",
+      "subtitle": "Uplifting young Kenyans since 2010."
+    },
+    "introduction": {
+      "paragraphOne": "Founded by Heino Dahmen in 2010, Fundi Kipusa is a volunteer-based local organisation for research, development and practical training.",
+      "paragraphTwo": "We are committed to uplifting young Kenyans by equipping them with practical skills, knowledge and opportunities that support self-sufficiency.",
+      "paragraphThree": "Our work introduces young people to practical skills and ideas in agriculture, engineering, construction, outdoor fitness and digital technologies, including blockchain.",
+      "paragraphFour": "We believe individual and collective actions should have positive influences locally and globally, and that a fair social living space for all people is important.",
+      "imageAlt": "Hands holding a seedling during a community farming activity"
+    },
+    "philosophy": "Our talented and diverse team works together for one purpose: to help the youth have a better life.",
+    "mission": {
+      "eyebrow": "Why we exist",
+      "title": "Our mission",
+      "description": "To empower young people with the knowledge, practical skills and opportunities they need to become self-sufficient, build meaningful careers and contribute positively to their communities.",
+      "cta": "We need your help. Donate",
+      "imageAlt": "Community members working together on a farm"
+    },
+    "team": {
+      "eyebrow": "The people behind our work",
+      "title": "Our team",
+      "description": "A dedicated team working together to create opportunities and make a positive difference in the lives of young people.",
+      "roles": {
+        "founderMentor": "Founder and Mentor",
+        "socialMedia": "Social Media",
+        "manager": "Manager",
+        "softwareDeveloper": "Software Developer"
+      }
+    }
+  },
+  "projects": {
+    "metadata": {
+      "title": "Our Projects",
+      "description": "Explore Fundi Kipusa projects in agriculture, construction, engineering, blockchain and sustainable jungle gym design.",
+      "ogTitle": "Fundi Kipusa Projects",
+      "ogDescription": "Hands-on programmes that build skills, create jobs and support sustainable communities."
+    },
+    "hero": {
+      "title": "Our projects",
+      "subtitle": "Hands-on programmes that build skills, jobs and sustainable communities."
+    },
+    "listing": {
+      "eyebrow": "What we do",
+      "title": "Turning ideas into opportunities",
+      "description": "Discover the initiatives through which we develop practical skills, encourage innovation and empower communities.",
+      "learnMore": "Learn more"
+    },
+    "detail": {
+      "notFound": "Project Not Found",
+      "eyebrow": "Our work",
+      "about": "About {title}",
+      "allProjects": "Explore all projects",
+      "contactEyebrow": "Get involved",
+      "contactTitle": "Interested in {title}?",
+      "contactDescription": "Talk to us about our work, opportunities and how you can get involved.",
+      "mediaEyebrow": "From the field",
+      "mediaTitle": "Project in practice"
+    },
+    "items": {
+      "agriculture": {
+        "title": "Agriculture",
+        "tagline": "Farming 4.0, I-Pots and practical growing",
+        "intro": "Fundi Kipusa’s agriculture work brings practical growing methods together with appropriate technology. At Hasiera Farm, the organisation documents organic food growing, I-Pot vertical planters, reused containers for seedlings, recycling and vermiculture. Farming 4.0 and De-Fa (Decentralized Farming) frame this work as a way to share useful skills and explore food production with the resources available locally.",
+        "imageAlt": "Farm plots and greenhouse structures",
+        "pillars": {
+          "1": {
+            "title": "Recycling",
+            "text": "We collect discarded plastics from local restaurants and hotels and use them to grow seedlings."
+          },
+          "2": {
+            "title": "Organic Farming",
+            "text": "At the Hasiera Farm we grow organic food using organic compost and natural pesticides like neem."
+          },
+          "3": {
+            "title": "Organic Compost",
+            "text": "Through vermiculture we make organic compost for our farm, and plan to sell it to other farmers."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "A practical response to local conditions",
+            "text": "Farming 4.0 and De-Fa connect agricultural knowledge with tools and methods that can be adapted to local conditions. The project explores how food can be grown with limited space and materials that are available nearby."
+          },
+          "practice": {
+            "title": "Learn by growing",
+            "text": "Activities documented by the organisation include working at Hasiera Farm, using I-Pots for vertical planting, reusing plastic containers for seedlings, growing organic produce and learning about compost through vermiculture."
+          },
+          "relevance": {
+            "title": "Skills for self-sufficiency",
+            "text": "Growing, caring for crops and making use of resources are practical skills people can carry into their own communities. The project presents these methods as learning opportunities; it does not claim a measured increase in harvests or income."
+          }
+        },
+        "mediaAlt": [
+          "A woman working with a blue vertical planter",
+          "A seedling growing in a reused container"
+        ]
+      },
+      "construction": {
+        "title": "Construction",
+        "tagline": "Practical building skills and sustainable design",
+        "intro": "Fundi Kipusa’s construction work connects practical building skills with design. The original project describes training young people in construction methods and computer-aided design, alongside an interest in sustainable, lower-cost homes that use space thoughtfully. This page presents the documented focus and does not imply that every design shown has been completed.",
+        "imageAlt": "Sustainable construction and building design",
+        "pillars": {
+          "1": {
+            "title": "Design & Modeling",
+            "text": "Using CAD software and Blender we create architectural models so clients can see their project in 3D."
+          },
+          "2": {
+            "title": "Education",
+            "text": "We teach youth the latest construction technologies and help them find work to support themselves."
+          },
+          "3": {
+            "title": "Construction",
+            "text": "We design and build buildings, apartment complexes, tennis courts and other amenities for our clients."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Design with everyday needs in mind",
+            "text": "The project explores sustainable construction and lower-cost housing. Its stated design interest is to make useful spaces work well, including on smaller plots, while considering the materials and methods available."
+          },
+          "practice": {
+            "title": "From drawing to building knowledge",
+            "text": "The source describes practical construction training and computer-aided design, including CAD and Blender models that help communicate a building idea in three dimensions."
+          },
+          "relevance": {
+            "title": "A foundation for future work",
+            "text": "Learning to read plans, model spaces and understand building methods can help young people develop useful technical experience. The available source does not document completion dates or outcomes for individual buildings."
+          }
+        },
+        "mediaAlt": [
+          "Low masonry wall under construction",
+          "A completed compact house with a curved exterior"
+        ]
+      },
+      "engineering": {
+        "title": "Engineering",
+        "tagline": "Fabrication, mechanics and appropriate technology",
+        "intro": "The Mtwapa workshop is a place for learning by making. Fundi Kipusa’s engineering material covers fabrication, mechanics, vehicle engineering and prototyping, with Speed Shop Kenya named as its engineering centre. The original site highlights a solar tuk-tuk and practical work on vehicles and farm equipment as examples of applying technical ideas to local needs.",
+        "imageAlt": "Engineering workshop and practical training in Mtwapa",
+        "pillars": {
+          "1": {
+            "title": "Research & Development",
+            "text": "Through our engineering centre Speed Shop Kenya we research the latest engineering technologies."
+          },
+          "2": {
+            "title": "Education",
+            "text": "Youth learn hands-on by building go-karts, modifying cars and building devices for the Hasiera Farm."
+          },
+          "3": {
+            "title": "Prototyping",
+            "text": "From idea to final test, we make sure every vehicle is stable, strong, safe and able to carry weight."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Engineering through real problems",
+            "text": "The project brings technical ideas into a workshop setting, where learners can see how components, tools and systems work together. The original material names fabrication, mechanics, robotics and vehicle engineering."
+          },
+          "practice": {
+            "title": "Build, examine and improve",
+            "text": "Documented activities include vehicle work, prototyping and making devices for Hasiera Farm. The solar tuk-tuk is a named example of engineering exploration; the local photographs show its frame and workshop process."
+          },
+          "relevance": {
+            "title": "Technical confidence that travels",
+            "text": "Hands-on projects let young people practise problem solving, careful testing and collaboration. These experiences can support future study and work without promising a particular job outcome."
+          }
+        },
+        "mediaAlt": [
+          "Engine and metal fabrication equipment in a workshop",
+          "Solar tuk-tuk chassis and electrical components",
+          "A locally built three-wheeled vehicle"
+        ]
+      },
+      "blockchain": {
+        "title": "Blockchain",
+        "tagline": "Blockchain learning with Kadogo Labs",
+        "intro": "Fundi Kipusa’s technology work includes blockchain education and experimentation. The original site names Kadogo Labs and describes exploring applications, including a Cardano-based concept intended to address challenges faced by farmers. This project is presented as technology learning and development; it is not an investment offer or a claim about financial performance.",
+        "imageAlt": "Blockchain source code displayed on a computer screen",
+        "pillars": {
+          "1": {
+            "title": "Software Development",
+            "text": "We build a decentralized application on the Cardano blockchain to help solve issues that farmers face."
+          },
+          "2": {
+            "title": "Investing",
+            "text": "Through Kadogo Coins we educate people about cryptocurrency markets and how to invest in them."
+          },
+          "3": {
+            "title": "Staking",
+            "text": "We run a staking pool that validates transactions on the Cardano blockchain and earns staking rewards."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Technology as a field to understand",
+            "text": "Blockchain is one of the digital technologies explored through the organisation’s work. Kadogo Labs is the project name used on the original site for experimentation with blockchain applications."
+          },
+          "practice": {
+            "title": "Learning through application ideas",
+            "text": "The original material describes a decentralized application concept on Cardano in response to challenges faced by farmers, alongside educational material about digital currencies and blockchain validation."
+          },
+          "relevance": {
+            "title": "Curiosity, literacy and problem solving",
+            "text": "Working through an application idea can help learners ask where a technology may be useful, how it works and what limitations it has. No claims are made here about adoption, investment returns or financial performance."
+          }
+        },
+        "mediaAlt": [
+          "Blockchain application code developed as part of technology exploration"
+        ]
+      },
+      "design-gym": {
+        "title": "Design & Gym",
+        "tagline": "Outdoor group fitness and jungle gym design",
+        "intro": "Fundi Kipusa’s original site documents outdoor group fitness as well as the design of jungle gyms for hotels and villas. The local photographs and video show people exercising together outdoors; they do not establish a membership scheme or a fixed set of fitness services.",
+        "imageAlt": "Outdoor group exercise during a Fundi Kipusa fitness session",
+        "pillars": {
+          "1": {
+            "title": "Custom Gym Design",
+            "text": "Bespoke jungle gym designs tailored to the surroundings and vision of each client."
+          },
+          "2": {
+            "title": "Natural Materials",
+            "text": "Sustainable, natural materials that blend into the environment."
+          },
+          "3": {
+            "title": "Safety and Compliance",
+            "text": "Every gym meets the highest safety standards for a secure, enjoyable experience."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Movement in a shared space",
+            "text": "The photographs and video document group exercise outdoors. The source also describes designing jungle gyms for leisure hotels and villas, linking practical design with active recreation."
+          },
+          "practice": {
+            "title": "Fitness and design activities",
+            "text": "The local media show people taking part in outdoor group workouts. The original project also discusses jungle gym design; no specific class timetable, membership plan or facility is documented."
+          },
+          "relevance": {
+            "title": "Well-being and community",
+            "text": "Shared physical activity creates a setting for participation and connection. The programme is one part of Fundi Kipusa’s wider work with young people and practical community activities."
+          }
+        },
+        "mediaAlt": [
+          "Group fitness workout outdoors",
+          "A person taking part in an outdoor exercise session",
+          "Group fitness activity documented by Fundi Kipusa"
+        ],
+        "video": {
+          "title": "Outdoor group fitness",
+          "description": "A locally held video of a group fitness activity. Playback starts only when you choose.",
+          "fallback": "Your browser cannot play this video."
+        }
+      }
+    }
+  },
+  "contact": {
+    "metadata": {
+      "title": "Contact Us",
+      "description": "Get in touch with Fundi Kipusa by email, phone or visit us at Mtwapa Creek, Kilifi.",
+      "ogTitle": "Contact Fundi Kipusa",
+      "ogDescription": "Be part of the community. Reach out to us."
+    },
+    "hero": {
+      "title": "Contact us",
+      "subtitle": "Be part of the community. We would love to hear from you."
+    },
+    "introduction": {
+      "eyebrow": "Get in touch",
+      "title": "Let's start a conversation.",
+      "description": "Have a question about our work, products, training programmes or partnerships? Reach out using any of the contact details below."
+    },
+    "details": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    },
+    "form": {
+      "title": "Send us a message",
+      "description": "Complete the form below and get in touch with our team."
+    }
+  },
+  "donate": {
+    "metadata": {
+      "title": "Donate",
+      "description": "Support youth training in farming, engineering and construction in Kenya. Every contribution helps build a better future.",
+      "ogTitle": "Donate to Fundi Kipusa",
+      "ogDescription": "Help us create opportunities for young people through practical skills and training."
+    },
+    "hero": {
+      "title": "We need your help",
+      "subtitle": "Every contribution helps a young Kenyan learn a skill for life."
+    },
+    "introduction": {
+      "eyebrow": "Make a difference",
+      "title": "Invest in skills. Empower communities.",
+      "description": "Your support helps Fundi Kipusa create opportunities for young people through practical skills, farming, engineering and construction training."
+    },
+    "information": {
+      "title": "Your contribution matters",
+      "description": "Every contribution supports our mission to build a more skilled, productive and self-reliant community."
+    },
+    "form": {
+      "title": "Make a donation",
+      "description": "Choose an amount you would like to contribute.",
+      "selectAmount": "Select donation amount",
+      "customAmount": "Custom amount (KES)",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your full name",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "07...",
+      "paymentMethod": "Preferred payment method",
+      "card": "Card",
+      "monthlyContribution": "Make this a monthly contribution.",
+      "monthlyNotice": "Monthly donations will require a recurring payment arrangement once the payment service is connected.",
+      "unavailableNotice": "Online donations are not available yet. This form does not collect or transmit payment information.",
+      "submit": "Donate {amount}{monthly} - {comingSoon}",
+      "monthly": "monthly",
+      "comingSoon": "Coming soon"
+    }
+  },
+  "health": {
+    "metadata": {
+      "title": "Health Services",
+      "description": "Discover the Kenya-Germany healthcare worker exchange programme and its approach to fair and sustainable international recruitment.",
+      "ogTitle": "Kenya-Germany Healthcare Worker Exchange",
+      "ogDescription": "Fair recruitment of Kenyan healthcare workers for German employers, in partnership with Stephen McCormick LTD."
+    },
+    "hero": {
+      "title": "Health Services",
+      "subtitle": "A responsible exchange of healthcare professionals between Kenya and Germany."
+    },
+    "introduction": {
+      "eyebrow": "Kenya - Germany Partnership",
+      "title": "Creating opportunities through healthcare exchange.",
+      "paragraphOne": "Germany faces a growing demand for nursing professionals due to demographic change. At the same time, Kenya continues to develop its public healthcare system and needs skilled professionals of its own. We believe international exchange can create valuable opportunities, provided it respects the long-term interests of both countries.",
+      "paragraphTwo": "Together with Stephen McCormick LTD, Fundi Kipusa CBO supports a structured approach to international healthcare recruitment, with an emphasis on fairness, transparency and sustainable outcomes.",
+      "imageAlt": "Healthcare professional representing the Kenya-Germany nursing exchange"
+    },
+    "principles": {
+      "eyebrow": "Our commitment",
+      "title": "Our principles",
+      "description": "International recruitment should create opportunities for individuals while respecting the long-term needs of healthcare systems in both countries.",
+      "first": "International recruitment should not undermine Kenya's healthcare system. The needs of local communities and the availability of skilled professionals at home must remain important considerations.",
+      "second": "The programme explores a time-limited stay model, with a proposed period of up to 10 years. This is a programme concept, not a guarantee of a visa, residence permit or employment term. Any stay remains subject to applicable laws and individual agreements.",
+      "third": "Participants can gain professional experience and new skills in Germany. The programme aims to encourage knowledge-sharing and opportunities to contribute to healthcare training and leadership in Kenya."
+    },
+    "process": {
+      "eyebrow": "The process",
+      "title": "How the programme works"
+    },
+    "steps": {
+      "selection": {
+        "title": "Selection",
+        "description": "Suitable candidates are identified locally and, with their agreement, introduced to prospective employers for online interviews and pre-selection."
+      },
+      "paperwork": {
+        "title": "Paperwork",
+        "description": "After an employer expresses interest, candidates receive guidance on the documentation and administrative requirements involved. All decisions remain subject to the relevant German authorities and applicable regulations."
+      },
+      "placement": {
+        "title": "Placement",
+        "description": "The programme provides intermediary support during the preparation, arrival and transition into employment, with attention to clear communication and fair, sustainable agreements."
+      }
+    },
+    "contact": {
+      "eyebrow": "Contact the programme",
+      "title": "Speak to our team",
+      "description": "Contact the relevant team for enquiries about candidates, recruitment and employer partnerships.",
+      "germany": "Germany",
+      "kenya": "Kenya",
+      "nurseCta": "Nurses: apply now",
+      "employerCta": "Employers: find nurses"
+    }
+  },
+  "portal": {
+    "metadata": {
+      "title": "Portal | Fundi Kipusa",
+      "description": "Choose the Fundi Kipusa account area for customers, nurses, employers or administrators."
+    },
+    "eyebrow": "Fundi Kipusa accounts",
+    "title": "Welcome to the Portal",
+    "description": "Choose the account area that matches how you work with Fundi Kipusa. Sign in to an existing account or start the relevant registration.",
+    "login": "Log in",
+    "register": "Create an account",
+    "account": "Open customer account",
+    "customers": {
+      "title": "Customers",
+      "description": "Sign in or register to access your customer account and account features."
+    },
+    "nurses": {
+      "title": "Nurses",
+      "description": "Manage a nurse account or begin an application for the healthcare programme.",
+      "info": "Application information"
+    },
+    "employers": {
+      "title": "Employers",
+      "description": "Create or access an employer account. Employer profiles are reviewed before candidate access is granted.",
+      "verification": "Employer accounts are subject to administrator review. Online subscriptions and payments are not currently available."
+    },
+    "administration": {
+      "title": "Administration",
+      "description": "For authorized Fundi Kipusa administrators.",
+      "login": "Administrator login",
+      "notice": "Administrator registration is not available publicly."
+    }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Privacy Policy | Fundi Kipusa",
+      "description": "Learn what information the Fundi Kipusa website currently handles and how to contact us about it."
+    },
+    "eyebrow": "Legal information",
+    "title": "Privacy Policy",
+    "intro": "This page describes personal information handled by the current Fundi Kipusa website and account features. It does not claim legal compliance; the policy and operational practices need review by a qualified privacy professional.",
+    "updated": "Last reviewed: 29 November 2026",
+    "sections": [
+      {
+        "title": "Accounts and sign-in",
+        "body": "When you register or sign in, the application uses Supabase Authentication. Account information includes your email address and authentication/session data. Supabase Authentication is also used to send account verification and password recovery emails. The application maintains user profiles and account roles for customer, nurse, employer and administrator areas."
+      },
+      {
+        "title": "Nurse and employer profiles",
+        "body": "Nurse profiles can include contact details, professional registration and licensing information, specialization, work history, qualifications and uploaded CVs, certificates, identification documents and interview videos. These files are stored in private Supabase Storage. Employer applications can include company and contact-person details, email, phone, registration number, organization type, industry, location, website and company description for administrator review. Do not submit information that is not needed for the relevant application."
+      },
+      {
+        "title": "Contact, orders and donations",
+        "body": "The public contact form currently does not send or save its entries. The shop checkout and donation forms are also inactive: their submit actions do not send form details, create an order or donation, or process a payment. Although the application contains administrative/database structures for contact, order and donation records, the public forms are not connected to them."
+      },
+      {
+        "title": "Files and access",
+        "body": "Nurse documents and interview videos are stored in private Supabase Storage buckets. The application creates time-limited signed links for authorized viewing in nurse account and administration screens. Access depends on authentication and the application’s existing authorization controls."
+      },
+      {
+        "title": "Service providers",
+        "body": "Supabase is used as the application’s authentication, database and file-storage provider. Supabase may process account, profile and uploaded-file information to provide these services. No analytics or advertising service is configured in the application code reviewed for this page."
+      },
+      {
+        "title": "Retention and deletion",
+        "body": "The application does not publish a retention schedule or provide a general self-service account deletion feature. Contact us to ask about information associated with your account or to request a correction or deletion. Requests may need verification and applicable records may be retained where required."
+      },
+      {
+        "title": "Contact and review",
+        "body": "For privacy questions, contact contact@fundikipusa.co.ke. This page needs legal review and confirmation of the organization’s operating procedures, data retention periods, hosting arrangements and contact process before it is treated as an approved legal policy."
+      }
+    ]
+  },
+  "cookies": {
+    "metadata": {
+      "title": "Cookie Policy | Fundi Kipusa",
+      "description": "See how authentication cookies and browser storage are used by the Fundi Kipusa website."
+    },
+    "eyebrow": "Legal information",
+    "title": "Cookie and Browser Storage Policy",
+    "intro": "The application uses a small number of cookies and browser storage entries to support sign-in, preferences and the shopping cart.",
+    "updated": "Last reviewed: 29 November 2026",
+    "sections": [
+      {
+        "title": "Authentication cookies",
+        "body": "Supabase Authentication uses cookies through the server-side Supabase client to maintain and refresh signed-in sessions. These are used for account access and security."
+      },
+      {
+        "title": "Theme preference",
+        "body": "The theme provider stores the selected light or dark theme in local storage so the site can restore that display preference on a later visit."
+      },
+      {
+        "title": "Shopping cart",
+        "body": "The shop stores cart items in local storage under the key fk-cart so the cart can be restored while you browse."
+      },
+      {
+        "title": "Dashboard sidebar",
+        "body": "The dashboard sidebar component stores its open or closed state in a sidebar_state cookie for up to seven days."
+      },
+      {
+        "title": "Analytics and consent",
+        "body": "No analytics or advertising cookies are configured in the application code reviewed for this page. The application does not currently provide a cookie consent banner or store a consent choice. Session storage is not used by the reviewed application code."
+      }
+    ],
+    "review": "Cookie settings and actual production cookie attributes should be confirmed during legal and technical review."
+  },
+  "gallery": {
+    "metadata": {
+      "title": "Gallery | Fundi Kipusa",
+      "description": "Photographs and video from Fundi Kipusa’s community, farming, engineering, construction and fitness activities."
+    },
+    "eyebrow": "From our projects",
+    "title": "Gallery",
+    "description": "A selection of photographs from Fundi Kipusa’s community programmes, practical training and projects.",
+    "groups": {
+      "community": "Community",
+      "agriculture": "Agriculture and I-Pot",
+      "engineering": "Engineering and construction",
+      "recreation": "Gym and fitness"
+    },
+    "imageAlt": {
+      "community": "Fundi Kipusa community members gathered outdoors",
+      "children": "Children taking part in a Fundi Kipusa community activity",
+      "women": "Women participating in a community farming activity",
+      "farmer": "Community members tending crops in an I-Pot garden",
+      "ipot": "Leafy vegetables growing in a vertical I-Pot planter",
+      "greenhouse": "Greenhouse structures at a local farm",
+      "harvest": "Fresh vegetables from the farm",
+      "engineering": "Young people working with tools in an engineering workshop",
+      "solar": "A solar tuk-tuk under construction in a workshop",
+      "tuktuk": "A locally built tuk-tuk at the workshop",
+      "construction": "A low-cost house built with local materials",
+      "gym": "A group taking part in an outdoor fitness session"
+    },
+    "videoTitle": "Outdoor group fitness session",
+    "videoDescription": "A local video of a group fitness session.",
+    "videoFallback": "Your browser does not support video playback."
+  },
+  "shop": {
+    "metadata": {
+      "title": "Shop",
+      "description": "Unique products inspired by the Kenyan coast. Every purchase supports youth training."
+    },
+    "productNotFound": "Product not found | Fundi Kipusa",
+    "title": "Shop",
+    "description": "Unique products inspired by the Kenyan coast. Every purchase funds youth training.",
+    "allCategories": "All",
+    "categories": {
+      "watches": "Watches",
+      "handmadeProducts": "Handmade Products",
+      "accessories": "Accessories"
+    },
+    "searchLabel": "Search products",
+    "searchPlaceholder": "Search products",
+    "sortLabel": "Sort products",
+    "sort": {
+      "newest": "Newest",
+      "priceAscending": "Price: low to high",
+      "priceDescending": "Price: high to low"
+    },
+    "noResults": "No products match your search.",
+    "status": {
+      "soldOut": "Sold out",
+      "maximumInCart": "Maximum in cart",
+      "chooseOptions": "Choose options",
+      "addToCart": "Add to cart",
+      "currentlySoldOut": "Currently sold out",
+      "stockAvailable": "{count} available",
+      "stockInCart": "Available stock is already in your cart",
+      "chooseOption": "Choose {option}",
+      "loadingCart": "Loading cart..."
+    },
+    "backToShop": "Back to shop",
+    "quantity": "Quantity",
+    "sku": "SKU",
+    "selectVariant": "Select a product option",
+    "imageUnavailable": "No image",
+    "purchaseNote": "Every purchase supports youth training and development.",
+    "options": {
+      "strap": "Strap",
+      "style": "Style",
+      "values": {
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large",
+        "classic": "Classic",
+        "colourful": "Colourful"
+      }
+    },
+    "products": {
+      "driftwood-watch": {
+        "name": "Driftwood Watch",
+        "description": "A distinctive handcrafted watch inspired by the natural beauty of the Kenyan coast. Each piece celebrates creativity, craftsmanship and sustainable design."
+      },
+      "coral-watch": {
+        "name": "Coral Watch",
+        "description": "A handcrafted accessory inspired by coastal colours and natural materials."
+      },
+      "beadwork-watch": {
+        "name": "Beadwork Watch",
+        "description": "A unique watch celebrating detailed beadwork and creative craftsmanship."
+      },
+      "solar-watch": {
+        "name": "Solar Watch",
+        "description": "A contemporary design inspired by the sun and the vibrant Kenyan coast."
+      }
+    }
+  },
+  "adminShop": {
+    "categories": "Categories",
+    "categoryName": "Category name",
+    "slug": "Slug",
+    "description": "Description",
+    "imageUrl": "Category image URL",
+    "active": "Active",
+    "sortOrder": "Sort order",
+    "createCategory": "Create category",
+    "saveCategory": "Save category",
+    "variants": "Product variants",
+    "attributesHelp": "Enter flexible attributes as JSON text pairs, such as {\"Size\":\"Small\"}.",
+    "variantName": "Variant name",
+    "sku": "SKU",
+    "optionalPrice": "Optional variant price",
+    "variantStock": "Variant stock",
+    "inventory": "Inventory",
+    "quantity": "Quantity",
+    "adjustment": "Stock adjustment",
+    "reason": "Reason",
+    "lowStock": "Low stock",
+    "outOfStock": "Out of stock",
+    "movementHistory": "Movement history"
+  },
+  "cart": {
+    "loading": "Loading your cart...",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "Discover something unique from Fundi Kipusa.",
+    "browseShop": "Browse the shop",
+    "title": "Your cart",
+    "quantityFor": "Quantity for {name}",
+    "unavailable": "This product or option is currently unavailable.",
+    "removeItem": "Remove {name}",
+    "clear": "Clear cart",
+    "summary": "Order summary",
+    "total": "Total",
+    "deliveryNote": "Delivery arrangements will be confirmed separately.",
+    "checkout": "Continue to checkout",
+    "continueShopping": "Continue shopping"
+  },
+  "checkout": {
+    "loading": "Loading checkout...",
+    "emptyTitle": "Your cart is empty",
+    "returnToShop": "Return to shop",
+    "title": "Checkout",
+    "description": "Place your order as a guest or with your signed-in account.",
+    "customerDetails": "Customer details",
+    "fullName": "Full name",
+    "namePlaceholder": "Your full name",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone number",
+    "phonePlaceholder": "07XXXXXXXX",
+    "deliveryDetails": "Delivery details for items that require shipping",
+    "townCity": "Town or city",
+    "cityPlaceholder": "e.g. Mombasa",
+    "deliveryAddress": "Delivery address",
+    "addressPlaceholder": "Enter your delivery location",
+    "returnToCart": "Return to cart",
+    "summary": "Order summary",
+    "quantity": "Quantity: {count}",
+    "deliveryNote": "The final total uses current catalogue prices. Shipping, tax and discounts are currently set to zero.",
+    "notes": "Order notes (optional)",
+    "placeOrder": "Place order",
+    "submitting": "Placing order…",
+    "paymentPendingNotice": "Available stock is held for 30 minutes. Online payment is currently unavailable.",
+    "estimatedTotal": "Estimated total",
+    "errors": {
+      "invalid": "Check your contact details and cart quantities. Enter a Kenyan mobile number.",
+      "conflict": "This checkout attempt was already used with different details. Review your cart and try again.",
+      "unavailable": "An item or variant is no longer available. Review your cart.",
+      "currency": "Items priced in different currencies must be ordered separately.",
+      "stock": "There is insufficient stock for one or more items. Review your cart quantities.",
+      "delivery": "Enter both a town or city and a delivery address for items that require shipping.",
+      "server": "We could not confirm the order. Your cart was kept. Try again with the same details."
+    }
+  },
+  "order": {
+    "metadata": {
+      "title": "Order confirmation",
+      "description": "View your Fundi Kipusa order."
+    },
+    "title": "Order confirmation",
+    "reference": "Order reference",
+    "continueShopping": "Continue shopping",
+    "orderStatus": "Order status",
+    "paymentStatus": "Payment status",
+    "pendingPayment": "Awaiting payment",
+    "paymentPending": "Pending",
+    "statusUnavailable": "Status unavailable",
+    "reservationExpired": "The stock reservation expired and the items were returned to available stock.",
+    "paymentNotice": "Online payment is currently unavailable.",
+    "items": "Items purchased",
+    "itemQuantity": "{quantity} × {price} each",
+    "total": "Order total",
+    "delivery": "Delivery address",
+    "guestAccess": "Bookmark this page to view your guest order in this browser for up to 30 days. Access depends on this browser retaining its order cookie."
+  }
+}

@@ -1,0 +1,823 @@
+{
+  "common": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "projects": "Projekte",
+    "shop": "Shop",
+    "healthServices": "Gesundheitsdienste",
+    "portal": "Portal",
+    "gallery": "Galerie",
+    "donate": "Spenden",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "language": "Sprache",
+    "switchLanguage": "Sprache wechseln",
+    "switchToLight": "Zum hellen Design wechseln",
+    "switchToDark": "Zum dunklen Design wechseln",
+    "mainNavigation": "Hauptnavigation",
+    "mobileNavigation": "Mobile Navigation",
+    "openNavigation": "Navigation öffnen",
+    "closeNavigation": "Navigation schließen",
+    "cart": "Warenkorb",
+    "cartWithCount": "Warenkorb, {count} {itemLabel}",
+    "item": "Artikel",
+    "items": "Artikel"
+  },
+  "navigation": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "projects": "Projekte",
+    "shop": "Shop",
+    "healthServices": "Gesundheitsdienste",
+    "portal": "Portal",
+    "gallery": "Galerie",
+    "defaToken": "DeFa-Token",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "description": "Eine bessere Zukunft für junge Menschen. Seit 2010 vermitteln wir jungen Menschen in Kenia praktische Fähigkeiten, Wissen und Chancen für ein selbstbestimmtes Leben.",
+    "discoverMission": "Unsere Mission entdecken",
+    "explore": "Entdecken",
+    "about": "Über uns",
+    "projects": "Unsere Projekte",
+    "shop": "Shop",
+    "healthServices": "Gesundheitsdienste",
+    "defaToken": "DeFa-Token",
+    "contact": "Kontakt",
+    "resources": "Ressourcen",
+    "donate": "Spenden",
+    "myOrders": "Meine Bestellungen",
+    "portal": "Portal",
+    "gallery": "Galerie",
+    "privacy": "Datenschutzerklärung",
+    "cookies": "Cookie-Richtlinie",
+    "getInTouch": "Kontakt",
+    "copyright": "Alle Rechte vorbehalten."
+  },
+  "home": {
+    "metadata": {
+      "title": "Fundi Kipusa | Eine bessere Zukunft für junge Menschen in Kenia",
+      "description": "Fundi Kipusa vermittelt jungen Menschen in Kenia praxisnahe Fähigkeiten in Landwirtschaft, Ingenieurwesen, Bauwesen, Blockchain und Gesundheitswesen.",
+      "ogTitle": "Fundi Kipusa | Eine bessere Zukunft für junge Menschen",
+      "ogDescription": "Fähigkeiten für ein selbstbestimmtes Leben in Mtwapa, Kilifi – seit 2010."
+    },
+    "hero": {
+      "imageAlt": "Junge Menschen aus Kenia arbeiten auf einem ökologischen Bauernhof",
+      "titlePrefix": "Eine bessere Zukunft",
+      "titleHighlight": "für junge Menschen",
+      "description": "Seit 2010 vermitteln wir jungen Menschen in Kenia praktische Fähigkeiten in Landwirtschaft, Ingenieurwesen, Bauwesen und Technologie.",
+      "projectsCta": "Unsere Projekte entdecken",
+      "donateCta": "Unterstützen Sie uns"
+    },
+    "quickLinks": {
+      "missionTitle": "Unsere Mission",
+      "missionDescription": "Ziele und Vision",
+      "projectsTitle": "Unsere Projekte",
+      "projectsDescription": "Landwirtschaft, Bauwesen, Ingenieurwesen und Blockchain",
+      "contactTitle": "Kontakt",
+      "contactDescription": "Werden Sie Teil der Gemeinschaft"
+    },
+    "work": {
+      "eyebrow": "Was wir tun",
+      "title": "Fähigkeiten, die Chancen schaffen",
+      "description": "Wir verbinden praxisnahe Ausbildung mit Forschung und Innovation, um Gemeinschaften zu stärken und nachhaltige Chancen zu schaffen."
+    },
+    "areas": {
+      "agriculture": "Landwirtschaft",
+      "engineering": "Ingenieurwesen",
+      "construction": "Bauwesen",
+      "blockchain": "Blockchain",
+      "explore": "Entdecken",
+      "fitness": "Fitness"
+    },
+    "about": {
+      "eyebrow": "Wer wir sind",
+      "title": "Über Fundi Kipusa",
+      "paragraphOne": "Fundi Kipusa wurde 2010 von Heino Dahmen gegründet und ist eine ehrenamtlich getragene lokale Organisation für Forschung, Entwicklung und praktische Ausbildung.",
+      "paragraphTwo": "Wir ermöglichen jungen Menschen praktisches Lernen in Landwirtschaft, Technik, Bauwesen, Fitness im Freien und digitalen Technologien wie Blockchain.",
+      "cta": "Unsere Geschichte entdecken",
+      "imageAlt": "Frauen bei einer gemeinschaftlichen Aktivität von Fundi Kipusa"
+    },
+    "quote": {
+      "text": "Vor allem möchten wir, dass Menschen beruflich und persönlich erfolgreich sind.",
+      "attribution": "Gründer und Mentor"
+    },
+    "health": {
+      "imageAlt": "Pflegefachkraft im Gesundheitswesen",
+      "eyebrow": "Chancen im Gesundheitswesen",
+      "title": "Austausch im Gesundheitswesen zwischen Kenia und Deutschland",
+      "description": "Ein fairer, zeitlich begrenzter Austausch von Pflegefachkräften, der den Pflegebereich in Deutschland unterstützt und zugleich Fähigkeiten und Einkommen nach Kenia zurückbringt.",
+      "cta": "Mehr über das Programm erfahren"
+    },
+    "contact": {
+      "eyebrow": "Mitmachen",
+      "title": "Nehmen Sie Kontakt auf",
+      "description": "Haben Sie eine Frage, möchten Sie mit uns zusammenarbeiten oder unsere Arbeit unterstützen? Wir freuen uns, von Ihnen zu hören."
+    },
+    "contactForm": {
+      "name": "Ihr Name",
+      "namePlaceholder": "Geben Sie Ihren Namen ein",
+      "email": "E-Mail-Adresse",
+      "emailPlaceholder": "Geben Sie Ihre E-Mail-Adresse ein",
+      "subject": "Betreff",
+      "subjectPlaceholder": "Wie können wir helfen?",
+      "message": "Ihre Nachricht",
+      "messagePlaceholder": "Wie können wir Sie unterstützen?",
+      "pending": "Bitte warten …",
+      "submit": "Nachricht senden",
+      "notConnected": "Das Kontaktformular ist noch nicht angebunden. Bitte kontaktieren Sie uns über die Angaben in der Fußzeile."
+    }
+  },
+  "about": {
+    "metadata": {
+      "title": "Über Fundi Kipusa",
+      "description": "Erfahren Sie mehr über Fundi Kipusa, unsere Mission, unser Team und unseren Einsatz für praxisnahe Fähigkeiten und mehr Selbstständigkeit junger Menschen in Kenia.",
+      "ogTitle": "Über Fundi Kipusa",
+      "ogDescription": "Unsere Mission ist es, junge Menschen mit Wissen und Fähigkeiten für ein selbstbestimmtes Leben zu stärken."
+    },
+    "hero": {
+      "title": "Über uns",
+      "subtitle": "Seit 2010 setzen wir uns für junge Menschen in Kenia ein."
+    },
+    "introduction": {
+      "paragraphOne": "Fundi Kipusa wurde 2010 von Heino Dahmen gegründet und ist eine ehrenamtlich getragene lokale Organisation für Forschung, Entwicklung und praktische Ausbildung.",
+      "paragraphTwo": "Wir möchten junge Menschen in Kenia stärken, indem wir ihnen praxisnahe Fähigkeiten, Wissen und Chancen für ein selbstbestimmtes Leben vermitteln.",
+      "paragraphThree": "Unsere Arbeit vermittelt jungen Menschen praktische Fähigkeiten und Kenntnisse in Landwirtschaft, Technik, Bauwesen, Fitness im Freien und digitalen Technologien wie Blockchain.",
+      "paragraphFour": "Wir sind überzeugt, dass individuelles und gemeinschaftliches Handeln vor Ort und weltweit positive Wirkung entfalten kann und dass ein gerechtes gesellschaftliches Lebensumfeld für alle wichtig ist.",
+      "imageAlt": "Hände halten einen Setzling bei einer gemeinschaftlichen landwirtschaftlichen Aktivität"
+    },
+    "philosophy": "Unser engagiertes und vielfältiges Team arbeitet gemeinsam daran, jungen Menschen ein besseres Leben zu ermöglichen.",
+    "mission": {
+      "eyebrow": "Warum es uns gibt",
+      "title": "Unsere Mission",
+      "description": "Wir möchten jungen Menschen das Wissen, die praktischen Fähigkeiten und die Chancen vermitteln, die sie brauchen, um selbstständig zu werden, eine erfüllende berufliche Laufbahn aufzubauen und einen positiven Beitrag für ihre Gemeinschaft zu leisten.",
+      "cta": "Helfen Sie mit Ihrer Spende",
+      "imageAlt": "Menschen aus der Gemeinschaft arbeiten gemeinsam auf einem Bauernhof"
+    },
+    "team": {
+      "eyebrow": "Die Menschen hinter unserer Arbeit",
+      "title": "Unser Team",
+      "description": "Ein engagiertes Team schafft gemeinsam Chancen und setzt sich dafür ein, das Leben junger Menschen positiv zu verändern.",
+      "roles": {
+        "founderMentor": "Gründer und Mentor",
+        "socialMedia": "Soziale Medien",
+        "manager": "Manager",
+        "softwareDeveloper": "Softwareentwickler"
+      }
+    }
+  },
+  "projects": {
+    "metadata": {
+      "title": "Unsere Projekte",
+      "description": "Entdecken Sie die Projekte von Fundi Kipusa in Landwirtschaft, Bauwesen, Ingenieurwesen, Blockchain und nachhaltigem Spielplatzbau.",
+      "ogTitle": "Projekte von Fundi Kipusa",
+      "ogDescription": "Praxisnahe Programme, die Fähigkeiten vermitteln, berufliche Chancen schaffen und nachhaltige Gemeinschaften stärken."
+    },
+    "hero": {
+      "title": "Unsere Projekte",
+      "subtitle": "Praxisnahe Programme, die Fähigkeiten vermitteln, Chancen eröffnen und nachhaltige Gemeinschaften stärken."
+    },
+    "listing": {
+      "eyebrow": "Was wir tun",
+      "title": "Aus Ideen werden Chancen",
+      "description": "Entdecken Sie unsere Initiativen, mit denen wir praktische Fähigkeiten vermitteln, Innovation fördern und Gemeinschaften stärken.",
+      "learnMore": "Mehr erfahren"
+    },
+    "detail": {
+      "notFound": "Projekt nicht gefunden",
+      "eyebrow": "Unsere Arbeit",
+      "about": "Über {title}",
+      "allProjects": "Alle Projekte entdecken",
+      "contactEyebrow": "Mitmachen",
+      "contactTitle": "Interessieren Sie sich für {title}?",
+      "contactDescription": "Sprechen Sie mit uns über unsere Arbeit, mögliche Chancen und darüber, wie Sie sich einbringen können.",
+      "mediaEyebrow": "Einblicke aus der Praxis",
+      "mediaTitle": "Das Projekt in Bildern"
+    },
+    "items": {
+      "agriculture": {
+        "title": "Landwirtschaft",
+        "tagline": "Landwirtschaft 4.0, I-Pots und praktischer Anbau",
+        "intro": "Die landwirtschaftliche Arbeit von Fundi Kipusa verbindet praktische Anbaumethoden mit geeigneter Technologie. Auf der Hasiera Farm dokumentiert die Organisation ökologischen Lebensmittelanbau, vertikale I-Pot-Pflanzgefäße, wiederverwendete Behälter für Setzlinge, Recycling und Wurmkompostierung. Farming 4.0 und De-Fa (Decentralized Farming) stehen für den Austausch nützlicher Kenntnisse und die Erprobung von Lebensmittelanbau mit lokal verfügbaren Mitteln.",
+        "imageAlt": "Felder und Gewächshausanlagen",
+        "pillars": {
+          "1": {
+            "title": "Wiederverwertung",
+            "text": "Wir sammeln ausrangierte Kunststoffe aus lokalen Restaurants und Hotels und verwenden sie für die Anzucht von Setzlingen."
+          },
+          "2": {
+            "title": "Ökologischer Landbau",
+            "text": "Auf der Hasiera Farm bauen wir ökologische Lebensmittel mit Kompost und natürlichen Pflanzenschutzmitteln wie Neem an."
+          },
+          "3": {
+            "title": "Organischer Kompost",
+            "text": "Mit Wurmkompostierung stellen wir Kompost für unseren Hof her und planen, ihn auch an andere landwirtschaftliche Betriebe zu verkaufen."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Praktische Antworten auf lokale Bedingungen",
+            "text": "Farming 4.0 und De-Fa verbinden landwirtschaftliches Wissen mit Werkzeugen und Methoden, die an örtliche Bedingungen angepasst werden können. Das Projekt erkundet, wie sich Lebensmittel auch mit begrenztem Platz und verfügbaren Materialien anbauen lassen."
+          },
+          "practice": {
+            "title": "Lernen durch Anbau",
+            "text": "Zu den dokumentierten Aktivitäten gehören die Arbeit auf der Hasiera Farm, vertikaler Anbau in I-Pots, wiederverwendete Kunststoffbehälter für Setzlinge, ökologischer Anbau und die Herstellung von Wurmkompost."
+          },
+          "relevance": {
+            "title": "Fähigkeiten für mehr Selbstständigkeit",
+            "text": "Pflanzen anbauen und pflegen sowie vorhandene Ressourcen nutzen sind praktische Fähigkeiten für den Alltag. Das Projekt beschreibt Lernmöglichkeiten, macht jedoch keine Angaben zu messbaren Ertrags- oder Einkommenssteigerungen."
+          }
+        },
+        "mediaAlt": [
+          "Eine Frau arbeitet an einem blauen vertikalen Pflanzgefäß",
+          "Ein Setzling wächst in einem wiederverwendeten Behälter"
+        ]
+      },
+      "construction": {
+        "title": "Bauwesen",
+        "tagline": "Praktische Baukenntnisse und nachhaltige Gestaltung",
+        "intro": "Die Bauarbeit von Fundi Kipusa verbindet praktische Fähigkeiten mit Gestaltung. Das ursprüngliche Projekt beschreibt die Ausbildung junger Menschen in Bautechniken und computergestützter Planung sowie das Interesse an nachhaltigen, kostengünstigeren Wohnhäusern mit durchdachter Raumnutzung. Die Darstellung des Schwerpunkts bedeutet nicht, dass jedes gezeigte Design bereits umgesetzt wurde.",
+        "imageAlt": "Nachhaltiges Bauen und Gebäudeplanung",
+        "pillars": {
+          "1": {
+            "title": "Entwurf und Modellierung",
+            "text": "Mit CAD-Software und Blender erstellen wir Architekturmodelle, damit unsere Kundinnen und Kunden ihr Projekt in 3D sehen können."
+          },
+          "2": {
+            "title": "Ausbildung",
+            "text": "Wir vermitteln jungen Menschen aktuelle Bautechnologien und unterstützen sie dabei, Arbeit zu finden und ihren Lebensunterhalt zu sichern."
+          },
+          "3": {
+            "title": "Bauprojekte",
+            "text": "Wir planen und bauen Gebäude, Wohnanlagen, Tennisplätze und weitere Einrichtungen für unsere Kundinnen und Kunden."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Planung mit Blick auf den Alltag",
+            "text": "Das Projekt beschäftigt sich mit nachhaltigem Bauen und kostengünstigerem Wohnraum. Dabei geht es laut Quelle darum, Räume sinnvoll zu gestalten, auch auf kleineren Grundstücken und mit Blick auf verfügbare Materialien und Methoden."
+          },
+          "practice": {
+            "title": "Vom Entwurf zu bautechnischem Wissen",
+            "text": "Die Quelle beschreibt praktische Bauausbildung und computergestützte Planung, darunter CAD und Blender, um Bauideen als dreidimensionale Modelle anschaulich zu machen."
+          },
+          "relevance": {
+            "title": "Eine Grundlage für den weiteren Berufsweg",
+            "text": "Pläne lesen, Räume modellieren und Bautechniken verstehen vermittelt jungen Menschen nützliche technische Erfahrung. Für einzelne Gebäude nennt die verfügbare Quelle keine Fertigstellung oder Ergebnisse."
+          }
+        },
+        "mediaAlt": [
+          "Niedrige Mauerarbeiten im Bau",
+          "Fertiggestelltes kompaktes Haus mit geschwungener Außenform"
+        ]
+      },
+      "engineering": {
+        "title": "Ingenieurwesen",
+        "tagline": "Fertigung, Mechanik und geeignete Technologie",
+        "intro": "Die Werkstatt in Mtwapa bietet Raum für praktisches Lernen. Die Technikarbeit von Fundi Kipusa umfasst Fertigung, Mechanik, Fahrzeugtechnik und Prototypenbau. Die Organisation nennt Speed Shop Kenya als ihr Technikzentrum. Die ursprüngliche Website hebt ein Solar-Tuk-Tuk sowie praktische Arbeiten an Fahrzeugen und Geräten für die Farm als Beispiele für technische Ideen mit lokalem Bezug hervor.",
+        "imageAlt": "Ingenieurwerkstatt und praxisnahe Ausbildung in Mtwapa",
+        "pillars": {
+          "1": {
+            "title": "Forschung und Entwicklung",
+            "text": "Über unser Ingenieurzentrum Speed Shop Kenya beschäftigen wir uns mit den neuesten Technologien im Ingenieurwesen."
+          },
+          "2": {
+            "title": "Ausbildung",
+            "text": "Junge Menschen sammeln praktische Erfahrung, indem sie Go-Karts bauen, Fahrzeuge umbauen und Geräte für die Hasiera Farm entwickeln."
+          },
+          "3": {
+            "title": "Prototypenbau",
+            "text": "Von der Idee bis zum abschließenden Test achten wir darauf, dass jedes Fahrzeug stabil, robust und sicher ist und Lasten tragen kann."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Technik anhand realer Fragen verstehen",
+            "text": "Das Projekt bringt technische Ideen in die Werkstatt. Dort können Lernende nachvollziehen, wie Bauteile, Werkzeuge und Systeme zusammenspielen. Die Quelle nennt Fertigung, Mechanik, Robotik und Fahrzeugtechnik."
+          },
+          "practice": {
+            "title": "Bauen, untersuchen und verbessern",
+            "text": "Zu den beschriebenen Aktivitäten gehören Arbeiten an Fahrzeugen, Prototypenbau und Geräte für die Hasiera Farm. Das Solar-Tuk-Tuk ist ein ausdrücklich genanntes Beispiel; die lokalen Fotos zeigen Rahmen und Werkstattarbeit."
+          },
+          "relevance": {
+            "title": "Technische Erfahrung für den nächsten Schritt",
+            "text": "Praktische Projekte ermöglichen es jungen Menschen, Problemlösung, sorgfältiges Testen und Zusammenarbeit zu üben. Diese Erfahrungen können eine spätere Ausbildung oder Arbeit unterstützen, garantieren jedoch keine bestimmte Stelle."
+          }
+        },
+        "mediaAlt": [
+          "Motor und Metallbearbeitungsgeräte in einer Werkstatt",
+          "Fahrgestell eines Solar-Tuk-Tuks mit elektrischen Bauteilen",
+          "Ein lokal gebautes dreirädriges Fahrzeug"
+        ]
+      },
+      "blockchain": {
+        "title": "Blockchain",
+        "tagline": "Blockchain-Lernen mit Kadogo Labs",
+        "intro": "Zur Technologiearbeit von Fundi Kipusa gehören Blockchain-Bildung und praktische Erkundung. Die ursprüngliche Website nennt Kadogo Labs und beschreibt die Auseinandersetzung mit Anwendungen, darunter ein Cardano-Konzept zu Herausforderungen in der Landwirtschaft. Hier wird das Projekt als Lernen und technische Entwicklung dargestellt – nicht als Anlageangebot oder Aussage zu finanziellen Ergebnissen.",
+        "imageAlt": "Blockchain-Quellcode auf einem Computerbildschirm",
+        "pillars": {
+          "1": {
+            "title": "Softwareentwicklung",
+            "text": "Wir entwickeln eine dezentrale Anwendung auf der Cardano-Blockchain, die zur Lösung von Herausforderungen in der Landwirtschaft beitragen soll."
+          },
+          "2": {
+            "title": "Investitionen",
+            "text": "Über Kadogo Coins informieren wir Menschen über Kryptowährungsmärkte und darüber, wie sie dort investieren können."
+          },
+          "3": {
+            "title": "Staking",
+            "text": "Wir betreiben einen Staking-Pool, der Transaktionen auf der Cardano-Blockchain validiert und Staking-Erträge erzielt."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Technologie verstehen lernen",
+            "text": "Blockchain ist eine der digitalen Technologien, mit denen sich die Organisation beschäftigt. Auf der ursprünglichen Website bezeichnet Kadogo Labs die Arbeit an und Erprobung von Blockchain-Anwendungen."
+          },
+          "practice": {
+            "title": "Lernen anhand möglicher Anwendungen",
+            "text": "Die Quelle beschreibt ein Konzept für eine dezentrale Anwendung auf Cardano, die Herausforderungen in der Landwirtschaft aufgreifen soll, sowie Bildungsinhalte zu digitalen Währungen und zur Validierung von Blockchain-Transaktionen."
+          },
+          "relevance": {
+            "title": "Neugier, digitale Kompetenz und Problemlösung",
+            "text": "Die Arbeit an einer Anwendungsidee hilft dabei, mögliche Einsatzbereiche, Funktionsweisen und Grenzen einer Technologie zu hinterfragen. Es werden keine Aussagen zu Verbreitung, Anlageerträgen oder finanzieller Leistung gemacht."
+          }
+        },
+        "mediaAlt": [
+          "Quellcode einer Blockchain-Anwendung aus der technischen Erkundung"
+        ]
+      },
+      "design-gym": {
+        "title": "Design & Spielgeräte",
+        "tagline": "Fitness im Freien und Gestaltung von Klettergeräten",
+        "intro": "Die ursprüngliche Website von Fundi Kipusa dokumentiert gemeinsames Fitnesstraining im Freien und die Gestaltung von Klettergeräten für Hotels und Villen. Die lokalen Fotos und das Video zeigen Menschen beim gemeinsamen Training im Freien. Sie belegen weder ein Mitgliedschaftsmodell noch ein festes Kursangebot.",
+        "imageAlt": "Gemeinsame Fitnessübungen im Freien bei einer Trainingseinheit von Fundi Kipusa",
+        "pillars": {
+          "1": {
+            "title": "Individuelle Spielplatzgestaltung",
+            "text": "Individuell angefertigte Kletter- und Spielgeräte, abgestimmt auf die Umgebung und die Vorstellungen unserer Kundinnen und Kunden."
+          },
+          "2": {
+            "title": "Natürliche Materialien",
+            "text": "Nachhaltige, natürliche Materialien, die sich harmonisch in die Umgebung einfügen."
+          },
+          "3": {
+            "title": "Sicherheit und Normen",
+            "text": "Jede Anlage erfüllt hohe Sicherheitsanforderungen und soll ein sicheres, angenehmes Spielerlebnis ermöglichen."
+          }
+        },
+        "sections": {
+          "context": {
+            "title": "Bewegung in Gemeinschaft",
+            "text": "Fotos und Video dokumentieren gemeinsames Training im Freien. Die Quelle beschreibt außerdem die Gestaltung von Klettergeräten für Ferienhotels und Villen und verbindet damit praktisches Design und aktive Freizeit."
+          },
+          "practice": {
+            "title": "Fitness und Gestaltung",
+            "text": "Die lokalen Medien zeigen Menschen bei gemeinsamen Trainingseinheiten im Freien. Das ursprüngliche Projekt behandelt außerdem die Gestaltung von Klettergeräten; konkrete Kurszeiten, Mitgliedschaften oder Einrichtungen sind nicht dokumentiert."
+          },
+          "relevance": {
+            "title": "Wohlbefinden und Gemeinschaft",
+            "text": "Gemeinsame Bewegung schafft einen Rahmen für Teilnahme und Austausch. Das Angebot ergänzt Fundi Kipusas breitere Arbeit mit jungen Menschen und praktische Aktivitäten in der Gemeinschaft."
+          }
+        },
+        "mediaAlt": [
+          "Gemeinsames Fitnesstraining im Freien",
+          "Eine Person bei einer Trainingseinheit im Freien",
+          "Dokumentierte Gruppenfitnessaktivität von Fundi Kipusa"
+        ],
+        "video": {
+          "title": "Gemeinsames Fitnesstraining im Freien",
+          "description": "Ein lokal gespeichertes Video einer Gruppenaktivität. Die Wiedergabe startet erst, wenn Sie sie auswählen.",
+          "fallback": "Ihr Browser kann dieses Video nicht abspielen."
+        }
+      }
+    }
+  },
+  "contact": {
+    "metadata": {
+      "title": "Kontakt",
+      "description": "Kontaktieren Sie Fundi Kipusa per E-Mail oder Telefon oder besuchen Sie uns am Mtwapa Creek in Kilifi.",
+      "ogTitle": "Kontakt zu Fundi Kipusa",
+      "ogDescription": "Werden Sie Teil der Gemeinschaft und nehmen Sie Kontakt mit uns auf."
+    },
+    "hero": {
+      "title": "Kontakt",
+      "subtitle": "Werden Sie Teil der Gemeinschaft. Wir freuen uns, von Ihnen zu hören."
+    },
+    "introduction": {
+      "eyebrow": "Nehmen Sie Kontakt auf",
+      "title": "Lassen Sie uns ins Gespräch kommen.",
+      "description": "Haben Sie Fragen zu unserer Arbeit, unseren Produkten, Ausbildungsprogrammen oder Partnerschaften? Nutzen Sie einfach eine der folgenden Kontaktmöglichkeiten."
+    },
+    "details": {
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "address": "Adresse"
+    },
+    "form": {
+      "title": "Schreiben Sie uns",
+      "description": "Füllen Sie das Formular unten aus, um unser Team zu kontaktieren."
+    }
+  },
+  "donate": {
+    "metadata": {
+      "title": "Spenden",
+      "description": "Unterstützen Sie die Ausbildung junger Menschen in Landwirtschaft, Ingenieurwesen und Bauwesen in Kenia. Jeder Beitrag hilft, eine bessere Zukunft zu gestalten.",
+      "ogTitle": "Spenden an Fundi Kipusa",
+      "ogDescription": "Helfen Sie uns, jungen Menschen durch praktische Fähigkeiten und Ausbildung neue Chancen zu eröffnen."
+    },
+    "hero": {
+      "title": "Wir brauchen Ihre Unterstützung",
+      "subtitle": "Jeder Beitrag hilft einem jungen Menschen in Kenia, eine Fähigkeit fürs Leben zu erlernen."
+    },
+    "introduction": {
+      "eyebrow": "Gemeinsam etwas bewirken",
+      "title": "In Fähigkeiten investieren. Gemeinschaften stärken.",
+      "description": "Ihre Unterstützung hilft Fundi Kipusa, jungen Menschen durch praxisnahe Fähigkeiten sowie Ausbildungen in Landwirtschaft, Ingenieurwesen und Bauwesen Chancen zu eröffnen."
+    },
+    "information": {
+      "title": "Ihr Beitrag zählt",
+      "description": "Jeder Beitrag unterstützt unsere Mission, eine besser qualifizierte, produktive und selbstständige Gemeinschaft aufzubauen."
+    },
+    "form": {
+      "title": "Spenden",
+      "description": "Wählen Sie den Betrag, den Sie beitragen möchten.",
+      "selectAmount": "Spendenbetrag auswählen",
+      "customAmount": "Anderer Betrag (KES)",
+      "fullName": "Vollständiger Name",
+      "fullNamePlaceholder": "Ihr vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Telefonnummer",
+      "phonePlaceholder": "07...",
+      "paymentMethod": "Bevorzugte Zahlungsmethode",
+      "card": "Karte",
+      "monthlyContribution": "Monatlich spenden.",
+      "monthlyNotice": "Monatliche Spenden erfordern eine wiederkehrende Zahlungsvereinbarung, sobald der Zahlungsdienst angebunden ist.",
+      "unavailableNotice": "Online-Spenden sind derzeit nicht verfügbar. Dieses Formular erfasst und übermittelt keine Zahlungsdaten.",
+      "submit": "{amount}{monthly} spenden – {comingSoon}",
+      "monthly": "monatlich",
+      "comingSoon": "Demnächst verfügbar"
+    }
+  },
+  "health": {
+    "metadata": {
+      "title": "Gesundheitswesen",
+      "description": "Erfahren Sie mehr über das Austauschprogramm für Gesundheitsfachkräfte zwischen Kenia und Deutschland und unseren Ansatz für eine faire und nachhaltige internationale Vermittlung.",
+      "ogTitle": "Austauschprogramm für Gesundheitsfachkräfte: Kenia und Deutschland",
+      "ogDescription": "Faire Vermittlung kenianischer Gesundheitsfachkräfte an deutsche Arbeitgeber in Zusammenarbeit mit Stephen McCormick LTD."
+    },
+    "hero": {
+      "title": "Gesundheitswesen",
+      "subtitle": "Ein verantwortungsvoller Austausch von Gesundheitsfachkräften zwischen Kenia und Deutschland."
+    },
+    "introduction": {
+      "eyebrow": "Partnerschaft zwischen Kenia und Deutschland",
+      "title": "Neue Chancen durch internationalen Austausch im Gesundheitswesen.",
+      "paragraphOne": "Aufgrund des demografischen Wandels steigt in Deutschland der Bedarf an Pflegefachkräften. Gleichzeitig entwickelt Kenia sein öffentliches Gesundheitswesen weiter und ist selbst auf qualifiziertes Fachpersonal angewiesen. Wir sind überzeugt, dass ein internationaler Austausch wertvolle Chancen schaffen kann, sofern die langfristigen Interessen beider Länder berücksichtigt werden.",
+      "paragraphTwo": "Gemeinsam mit Stephen McCormick LTD unterstützt Fundi Kipusa CBO einen strukturierten Ansatz für die internationale Vermittlung von Gesundheitsfachkräften. Dabei stehen Fairness, Transparenz und nachhaltige Ergebnisse im Mittelpunkt.",
+      "imageAlt": "Gesundheitsfachkraft als Symbol für den Austausch zwischen Kenia und Deutschland"
+    },
+    "principles": {
+      "eyebrow": "Unser Engagement",
+      "title": "Unsere Grundsätze",
+      "description": "Internationale Vermittlung soll Menschen neue Chancen eröffnen und zugleich den langfristigen Bedarf der Gesundheitssysteme beider Länder berücksichtigen.",
+      "first": "Die internationale Vermittlung darf das kenianische Gesundheitssystem nicht schwächen. Die Bedürfnisse der lokalen Bevölkerung und die Verfügbarkeit qualifizierter Fachkräfte im eigenen Land müssen wichtige Entscheidungskriterien bleiben.",
+      "second": "Das Programm verfolgt das Konzept eines zeitlich begrenzten Aufenthalts mit einer vorgesehenen Dauer von bis zu zehn Jahren. Dies ist ein Programmkonzept und keine Garantie für ein Visum, einen Aufenthaltstitel oder eine bestimmte Beschäftigungsdauer. Jeder Aufenthalt unterliegt den geltenden gesetzlichen Bestimmungen und individuellen Vereinbarungen.",
+      "third": "Die Teilnehmenden können in Deutschland berufliche Erfahrungen sammeln und neue Kompetenzen erwerben. Das Programm möchte den Wissensaustausch fördern und Möglichkeiten schaffen, später zur Ausbildung und Weiterentwicklung des Gesundheitswesens in Kenia beizutragen."
+    },
+    "process": {
+      "eyebrow": "Der Ablauf",
+      "title": "So funktioniert das Programm"
+    },
+    "steps": {
+      "selection": {
+        "title": "Auswahl",
+        "description": "Geeignete Kandidatinnen und Kandidaten werden vor Ort identifiziert und mit ihrem Einverständnis potenziellen Arbeitgebern für Online-Gespräche und eine Vorauswahl vorgestellt."
+      },
+      "paperwork": {
+        "title": "Formalitäten",
+        "description": "Nach dem Interesse eines Arbeitgebers erhalten die Kandidatinnen und Kandidaten Unterstützung bei den erforderlichen Unterlagen und administrativen Schritten. Alle Entscheidungen unterliegen den zuständigen deutschen Behörden und den geltenden Vorschriften."
+      },
+      "placement": {
+        "title": "Vermittlung",
+        "description": "Das Programm bietet Unterstützung bei der Vorbereitung, der Ankunft und dem Übergang in die Beschäftigung. Dabei legen wir Wert auf klare Kommunikation sowie faire und nachhaltige Vereinbarungen."
+      }
+    },
+    "contact": {
+      "eyebrow": "Kontakt zum Programm",
+      "title": "Sprechen Sie mit unserem Team",
+      "description": "Wenden Sie sich bei Fragen zu Bewerberinnen und Bewerbern, zur Vermittlung oder zu einer Zusammenarbeit mit Arbeitgebern an das zuständige Team.",
+      "germany": "Deutschland",
+      "kenya": "Kenia",
+      "nurseCta": "Pflegekräfte: Jetzt bewerben",
+      "employerCta": "Arbeitgeber: Pflegekräfte finden"
+    }
+  },
+  "portal": {
+    "metadata": {
+      "title": "Portal | Fundi Kipusa",
+      "description": "Wählen Sie den passenden Fundi-Kipusa-Konto-Zugang für Kundinnen und Kunden, Pflegekräfte, Arbeitgeber oder Administration."
+    },
+    "eyebrow": "Fundi-Kipusa-Konten",
+    "title": "Willkommen im Portal",
+    "description": "Wählen Sie den Kontobereich, der zu Ihrer Zusammenarbeit mit Fundi Kipusa passt. Melden Sie sich an oder beginnen Sie die passende Registrierung.",
+    "login": "Anmelden",
+    "register": "Konto erstellen",
+    "account": "Kundenkonto öffnen",
+    "customers": {
+      "title": "Kundinnen und Kunden",
+      "description": "Melden Sie sich an oder registrieren Sie sich, um Ihr Kundenkonto und dessen Funktionen zu nutzen."
+    },
+    "nurses": {
+      "title": "Pflegekräfte",
+      "description": "Verwalten Sie Ihr Pflegekräfte-Konto oder beginnen Sie eine Bewerbung für das Gesundheitsprogramm.",
+      "info": "Informationen zur Bewerbung"
+    },
+    "employers": {
+      "title": "Arbeitgeber",
+      "description": "Erstellen Sie ein Arbeitgeberkonto oder melden Sie sich an. Arbeitgeberprofile werden vor dem Zugriff auf Kandidaten geprüft.",
+      "verification": "Arbeitgeberkonten werden administrativ geprüft. Online-Abonnements und Zahlungen sind derzeit nicht verfügbar."
+    },
+    "administration": {
+      "title": "Administration",
+      "description": "Für autorisierte Administratorinnen und Administratoren von Fundi Kipusa.",
+      "login": "Administrator-Anmeldung",
+      "notice": "Eine öffentliche Administrator-Registrierung ist nicht verfügbar."
+    }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Datenschutzerklärung | Fundi Kipusa",
+      "description": "Erfahren Sie, welche Informationen die Fundi-Kipusa-Website derzeit verarbeitet und wie Sie uns dazu kontaktieren können."
+    },
+    "eyebrow": "Rechtliche Informationen",
+    "title": "Datenschutzerklärung",
+    "intro": "Diese Seite beschreibt personenbezogene Informationen, die von der aktuellen Fundi-Kipusa-Website und den Kontofunktionen verarbeitet werden. Sie ist keine Aussage über die Einhaltung gesetzlicher Vorgaben. Die Erklärung und die Abläufe müssen von qualifizierten Datenschutzfachleuten geprüft werden.",
+    "updated": "Zuletzt geprüft: 29. November 2026",
+    "sections": [
+      {
+        "title": "Konten und Anmeldung",
+        "body": "Bei Registrierung und Anmeldung verwendet die Anwendung Supabase Authentication. Zu den Kontoinformationen gehören Ihre E-Mail-Adresse sowie Authentifizierungs- und Sitzungsdaten. Supabase Authentication wird auch für Bestätigungs- und Wiederherstellungs-E-Mails genutzt. Außerdem verwaltet die Anwendung Nutzerprofile und Kontorollen für Kunden-, Pflegekräfte-, Arbeitgeber- und Administrationsbereiche."
+      },
+      {
+        "title": "Profile von Pflegekräften und Arbeitgebern",
+        "body": "Profile von Pflegekräften können Kontaktdaten, berufliche Zulassungs- und Lizenzangaben, Spezialisierung, Berufserfahrung, Qualifikationen sowie hochgeladene Lebensläufe, Zertifikate, Identitätsdokumente und Interviewvideos enthalten. Diese Dateien werden in privaten Supabase-Storage-Buckets gespeichert. Arbeitgeberbewerbungen können Unternehmens- und Kontaktpersonendaten, E-Mail, Telefonnummer, Registrierungsnummer, Organisationstyp, Branche, Standort, Website und Unternehmensbeschreibung für die administrative Prüfung enthalten. Übermitteln Sie nur Informationen, die für die jeweilige Bewerbung erforderlich sind."
+      },
+      {
+        "title": "Kontakt, Bestellungen und Spenden",
+        "body": "Das öffentliche Kontaktformular übermittelt oder speichert seine Eingaben derzeit nicht. Auch Shop-Kasse und Spendenformular sind inaktiv: Ihre Absendeaktionen übermitteln keine Formulardaten, legen keine Bestellung oder Spende an und verarbeiten keine Zahlung. Die Anwendung enthält zwar administrative Datenbankstrukturen für Kontakt-, Bestell- und Spendendatensätze, doch die öffentlichen Formulare sind nicht damit verbunden."
+      },
+      {
+        "title": "Dateien und Zugriff",
+        "body": "Dokumente und Interviewvideos von Pflegekräften werden in privaten Supabase-Storage-Buckets gespeichert. Die Anwendung erstellt zeitlich begrenzte signierte Links für berechtigte Ansichten in Pflegekräfte- und Administrationsbereichen. Der Zugriff richtet sich nach der Anmeldung und den bestehenden Berechtigungskontrollen der Anwendung."
+      },
+      {
+        "title": "Dienstleister",
+        "body": "Supabase stellt Authentifizierung, Datenbank und Dateispeicherung für die Anwendung bereit. Supabase kann Konto-, Profil- und Dateiinformationen verarbeiten, um diese Dienste bereitzustellen. Im für diese Seite geprüften Anwendungscode ist kein Analyse- oder Werbedienst eingerichtet."
+      },
+      {
+        "title": "Aufbewahrung und Löschung",
+        "body": "Die Anwendung veröffentlicht keine Aufbewahrungsfristen und bietet keine allgemeine Selbstbedienungsfunktion zur Kontolöschung. Kontaktieren Sie uns, wenn Sie Auskunft zu Ihrem Konto wünschen oder eine Berichtigung oder Löschung beantragen möchten. Anfragen müssen gegebenenfalls verifiziert werden; erforderliche Datensätze können weiter aufbewahrt werden."
+      },
+      {
+        "title": "Kontakt und Prüfung",
+        "body": "Bei Fragen zum Datenschutz schreiben Sie an contact@fundikipusa.co.ke. Bevor diese Seite als genehmigte Datenschutzerklärung gilt, müssen qualifizierte Fachleute sie prüfen und die Abläufe, Aufbewahrungsfristen, Hosting-Standorte und Kontaktverfahren der Organisation bestätigen."
+      }
+    ]
+  },
+  "cookies": {
+    "metadata": {
+      "title": "Cookie-Richtlinie | Fundi Kipusa",
+      "description": "Erfahren Sie, wie die Fundi-Kipusa-Website Authentifizierungs-Cookies und Browser-Speicher verwendet."
+    },
+    "eyebrow": "Rechtliche Informationen",
+    "title": "Cookie- und Browser-Speicher-Richtlinie",
+    "intro": "Die Anwendung verwendet einige Cookies und Browser-Speichereinträge für Anmeldung, Einstellungen und Warenkorb.",
+    "updated": "Zuletzt geprüft: 29. November 2026",
+    "sections": [
+      {
+        "title": "Authentifizierungs-Cookies",
+        "body": "Supabase Authentication verwendet über den serverseitigen Supabase-Client Cookies, um angemeldete Sitzungen aufrechtzuerhalten und zu erneuern. Sie dienen dem Kontozugriff und der Sicherheit."
+      },
+      {
+        "title": "Design-Einstellung",
+        "body": "Der Theme-Provider speichert das gewählte helle oder dunkle Design im lokalen Speicher, damit die Website diese Einstellung bei einem späteren Besuch wiederherstellen kann."
+      },
+      {
+        "title": "Warenkorb",
+        "body": "Der Shop speichert Warenkorb-Artikel unter dem Schlüssel fk-cart im lokalen Speicher, damit der Warenkorb beim Besuch der Website wiederhergestellt werden kann."
+      },
+      {
+        "title": "Dashboard-Seitenleiste",
+        "body": "Die Dashboard-Seitenleiste speichert ihren geöffneten oder geschlossenen Zustand bis zu sieben Tage lang im Cookie sidebar_state."
+      },
+      {
+        "title": "Analyse und Einwilligung",
+        "body": "Im für diese Seite geprüften Anwendungscode sind keine Analyse- oder Werbe-Cookies eingerichtet. Die Anwendung bietet derzeit weder ein Cookie-Einwilligungsbanner noch speichert sie eine Einwilligungsentscheidung. Der geprüfte Anwendungscode verwendet keinen Session-Speicher."
+      }
+    ],
+    "review": "Cookie-Einstellungen und tatsächliche Cookie-Attribute der Produktionsumgebung sollten rechtlich und technisch geprüft werden."
+  },
+  "gallery": {
+    "metadata": {
+      "title": "Galerie | Fundi Kipusa",
+      "description": "Fotos und Videos von Fundi Kipusas Gemeinschaftsarbeit, Landwirtschaft, Technik, Bauprojekten und Fitnessangeboten."
+    },
+    "eyebrow": "Einblicke in unsere Projekte",
+    "title": "Galerie",
+    "description": "Eine Auswahl von Fotos aus den Gemeinschaftsprogrammen, praxisnahen Trainings und Projekten von Fundi Kipusa.",
+    "groups": {
+      "community": "Gemeinschaft",
+      "agriculture": "Landwirtschaft und I-Pot",
+      "engineering": "Technik und Bau",
+      "recreation": "Fitness und Bewegung"
+    },
+    "imageAlt": {
+      "community": "Mitglieder der Fundi-Kipusa-Gemeinschaft im Freien",
+      "children": "Kinder bei einer Gemeinschaftsaktivität von Fundi Kipusa",
+      "women": "Frauen bei einer gemeinschaftlichen landwirtschaftlichen Aktivität",
+      "farmer": "Menschen aus der Gemeinschaft bei der Pflege eines I-Pot-Gartens",
+      "ipot": "Blattgemüse in einem vertikalen I-Pot-Pflanzgefäß",
+      "greenhouse": "Gewächshausanlagen auf einem lokalen Bauernhof",
+      "harvest": "Frisch geerntetes Gemüse vom Bauernhof",
+      "engineering": "Junge Menschen arbeiten mit Werkzeugen in einer Technikwerkstatt",
+      "solar": "Ein Solar-Tuk-Tuk im Bau in einer Werkstatt",
+      "tuktuk": "Ein lokal gebautes Tuk-Tuk in der Werkstatt",
+      "construction": "Ein kostengünstiges Haus aus lokalen Materialien",
+      "gym": "Eine Gruppe bei einer gemeinsamen Trainingseinheit im Freien"
+    },
+    "videoTitle": "Gemeinsame Trainingseinheit im Freien",
+    "videoDescription": "Ein lokales Video einer gemeinsamen Trainingseinheit.",
+    "videoFallback": "Ihr Browser unterstützt keine Videowiedergabe."
+  },
+  "shop": {
+    "metadata": {
+      "title": "Shop",
+      "description": "Einzigartige Produkte, inspiriert von Kenias Küste. Jeder Einkauf unterstützt die Ausbildung junger Menschen."
+    },
+    "productNotFound": "Produkt nicht gefunden | Fundi Kipusa",
+    "title": "Shop",
+    "description": "Einzigartige Produkte, inspiriert von Kenias Küste. Jeder Einkauf fördert die Ausbildung junger Menschen.",
+    "allCategories": "Alle",
+    "categories": {
+      "watches": "Uhren",
+      "handmadeProducts": "Handgefertigte Produkte",
+      "accessories": "Accessoires"
+    },
+    "searchLabel": "Produkte suchen",
+    "searchPlaceholder": "Produkte suchen",
+    "sortLabel": "Produkte sortieren",
+    "sort": {
+      "newest": "Neueste zuerst",
+      "priceAscending": "Preis: aufsteigend",
+      "priceDescending": "Preis: absteigend"
+    },
+    "noResults": "Keine Produkte entsprechen Ihrer Suche.",
+    "status": {
+      "soldOut": "Ausverkauft",
+      "maximumInCart": "Höchstmenge im Warenkorb",
+      "chooseOptions": "Optionen auswählen",
+      "addToCart": "In den Warenkorb",
+      "currentlySoldOut": "Derzeit ausverkauft",
+      "stockAvailable": "{count} verfügbar",
+      "stockInCart": "Der verfügbare Bestand befindet sich bereits in Ihrem Warenkorb",
+      "chooseOption": "{option} auswählen",
+      "loadingCart": "Warenkorb wird geladen..."
+    },
+    "backToShop": "Zurück zum Shop",
+    "quantity": "Menge",
+    "sku": "Artikelnummer",
+    "selectVariant": "Produktoption auswählen",
+    "imageUnavailable": "Kein Bild",
+    "purchaseNote": "Jeder Einkauf unterstützt die Ausbildung und Förderung junger Menschen.",
+    "options": {
+      "strap": "Armband",
+      "style": "Stil",
+      "values": {
+        "small": "Klein",
+        "medium": "Mittel",
+        "large": "Groß",
+        "classic": "Klassisch",
+        "colourful": "Farbenfroh"
+      }
+    },
+    "products": {
+      "driftwood-watch": {
+        "name": "Treibholz-Uhr",
+        "description": "Eine besondere handgefertigte Uhr, inspiriert von der natürlichen Schönheit der kenianischen Küste. Jedes Stück steht für Kreativität, Handwerkskunst und nachhaltiges Design."
+      },
+      "coral-watch": {
+        "name": "Korallen-Uhr",
+        "description": "Ein handgefertigtes Accessoire, inspiriert von den Farben der Küste und natürlichen Materialien."
+      },
+      "beadwork-watch": {
+        "name": "Perlenstickerei-Uhr",
+        "description": "Eine besondere Uhr, die aufwendige Perlenstickerei und kreatives Handwerk würdigt."
+      },
+      "solar-watch": {
+        "name": "Solar-Uhr",
+        "description": "Ein modernes Design, inspiriert von der Sonne und der lebendigen kenianischen Küste."
+      }
+    }
+  },
+  "adminShop": {
+    "categories": "Kategorien",
+    "categoryName": "Kategoriename",
+    "slug": "Slug",
+    "description": "Beschreibung",
+    "imageUrl": "Kategorie-Bild-URL",
+    "active": "Aktiv",
+    "sortOrder": "Sortierreihenfolge",
+    "createCategory": "Kategorie erstellen",
+    "saveCategory": "Kategorie speichern",
+    "variants": "Produktvarianten",
+    "attributesHelp": "Flexible Attribute als JSON-Textpaare eingeben, zum Beispiel {\"Size\":\"Small\"}.",
+    "variantName": "Variantenname",
+    "sku": "Artikelnummer",
+    "optionalPrice": "Optionaler Variantenpreis",
+    "variantStock": "Variantenbestand",
+    "inventory": "Bestand",
+    "quantity": "Menge",
+    "adjustment": "Bestandsänderung",
+    "reason": "Grund",
+    "lowStock": "Niedriger Bestand",
+    "outOfStock": "Nicht vorrätig",
+    "movementHistory": "Bewegungsverlauf"
+  },
+  "cart": {
+    "loading": "Ihr Warenkorb wird geladen...",
+    "emptyTitle": "Ihr Warenkorb ist leer",
+    "emptyDescription": "Entdecken Sie etwas Besonderes von Fundi Kipusa.",
+    "browseShop": "Zum Shop",
+    "title": "Ihr Warenkorb",
+    "quantityFor": "Menge für {name}",
+    "unavailable": "Dieses Produkt oder diese Option ist derzeit nicht verfügbar.",
+    "removeItem": "{name} entfernen",
+    "clear": "Warenkorb leeren",
+    "summary": "Bestellübersicht",
+    "total": "Gesamt",
+    "deliveryNote": "Die Lieferdetails werden separat bestätigt.",
+    "checkout": "Weiter zur Kasse",
+    "continueShopping": "Weiter einkaufen"
+  },
+  "checkout": {
+    "loading": "Kasse wird geladen...",
+    "emptyTitle": "Ihr Warenkorb ist leer",
+    "returnToShop": "Zurück zum Shop",
+    "title": "Kasse",
+    "description": "Bestellen Sie als Gast oder mit Ihrem angemeldeten Konto.",
+    "customerDetails": "Kundendaten",
+    "fullName": "Vollständiger Name",
+    "namePlaceholder": "Ihr vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "emailPlaceholder": "sie@beispiel.de",
+    "phone": "Telefonnummer",
+    "phonePlaceholder": "07XXXXXXXX",
+    "deliveryDetails": "Lieferdaten für Artikel, die versendet werden",
+    "townCity": "Ort oder Stadt",
+    "cityPlaceholder": "z. B. Mombasa",
+    "deliveryAddress": "Lieferadresse",
+    "addressPlaceholder": "Geben Sie den Lieferort ein",
+    "returnToCart": "Zurück zum Warenkorb",
+    "summary": "Bestellübersicht",
+    "quantity": "Menge: {count}",
+    "deliveryNote": "Der endgültige Betrag basiert auf den aktuellen Produktpreisen. Versandkosten, Steuern und Rabatte sind derzeit auf null gesetzt.",
+    "notes": "Anmerkungen zur Bestellung (optional)",
+    "placeOrder": "Bestellung aufgeben",
+    "submitting": "Bestellung wird aufgegeben…",
+    "paymentPendingNotice": "Verfügbare Ware wird 30 Minuten reserviert. Die Online-Zahlung ist derzeit nicht verfügbar.",
+    "estimatedTotal": "Voraussichtlicher Gesamtbetrag",
+    "errors": {
+      "invalid": "Prüfen Sie Ihre Kontaktdaten und Mengen. Geben Sie eine kenianische Mobilnummer ein.",
+      "conflict": "Dieser Bestellversuch wurde bereits mit anderen Angaben verwendet. Prüfen Sie Ihren Warenkorb und versuchen Sie es erneut.",
+      "unavailable": "Ein Artikel oder eine Variante ist nicht mehr verfügbar. Prüfen Sie Ihren Warenkorb.",
+      "currency": "Artikel mit unterschiedlichen Währungen müssen getrennt bestellt werden.",
+      "stock": "Ein oder mehrere Artikel sind nicht in ausreichender Menge verfügbar. Prüfen Sie die Mengen im Warenkorb.",
+      "delivery": "Geben Sie für Artikel, die versendet werden, einen Ort und eine Lieferadresse ein.",
+      "server": "Die Bestellung konnte nicht bestätigt werden. Ihr Warenkorb bleibt erhalten. Versuchen Sie es mit denselben Angaben erneut."
+    }
+  },
+  "order": {
+    "metadata": {
+      "title": "Bestellbestätigung",
+      "description": "Sehen Sie Ihre Fundi Kipusa-Bestellung ein."
+    },
+    "title": "Bestellbestätigung",
+    "reference": "Bestellreferenz",
+    "continueShopping": "Weiter einkaufen",
+    "orderStatus": "Bestellstatus",
+    "paymentStatus": "Zahlungsstatus",
+    "pendingPayment": "Zahlung ausstehend",
+    "paymentPending": "Ausstehend",
+    "statusUnavailable": "Status nicht verfügbar",
+    "reservationExpired": "Die Reservierung ist abgelaufen. Die Artikel sind wieder verfügbar.",
+    "paymentNotice": "Die Online-Zahlung ist derzeit nicht verfügbar.",
+    "items": "Bestellte Artikel",
+    "itemQuantity": "{quantity} × {price} pro Stück",
+    "total": "Gesamtbetrag",
+    "delivery": "Lieferadresse",
+    "guestAccess": "Speichern Sie diese Seite als Lesezeichen, um Ihre Gastbestellung bis zu 30 Tage in diesem Browser aufzurufen. Der Zugriff setzt voraus, dass das Bestell-Cookie gespeichert bleibt."
+  }
+}
